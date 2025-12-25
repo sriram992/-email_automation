@@ -1,0 +1,21 @@
+# AutoGen 0.4.x (AG2)
+autogen-agentchat==0.4.0
+autogen-ext[gemini]==0.4.0
+autogen-core==0.4.0
+
+# Google Gemini
+google-generativeai
+
+# Database
+psycopg2-binary==2.9.9
+qdrant-client==1.7.0
+
+# Gmail API
+google-auth==2.25.2
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-api-python-client==2.110.0
+
+# Utilities
+python-dotenv==1.0.0
+sentence-transformers==2.2.2
